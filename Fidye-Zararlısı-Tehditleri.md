@@ -1,1 +1,20 @@
-Coming soon
+# Giriş
+Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan başta fidye zararlıları olmak üzere her türlü tehdit hakkında tespit yöntemleri ve diğer ayrıntılar paylaşılacaktır.
+
+## Ryuk Fidye Zararlısı
+**Yaygın Enfeksiyon Yolu:**  Oltalama saldırısı -> Trickbot/Emotet Trojan zararlıları -> Manuel enfekte etme
+
+| Aktivite | Event Id | ATT&CK ID | Aşama |
+|---|---|---|---|
+| Registry **Run** anahtarı altında **svchos** isminde bir girdi **yaratır** | [4657](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4657) | [T1060](https://attack.mitre.org/techniques/T1060/)| Ransomware |
+| **cmd.exe** Prosesini **/C REG ADD "HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" /v "svchos" /t REG_SZ /d "C:\users\Public\gFgYl.exe" /f** parametreleriyle **çalıştırır** | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | [T1059](https://attack.mitre.org/techniques/T1059/)| Ransomware |
+
+
+## Netwalker Fidye Zararlısı
+**Yaygın Enfeksiyon Yolu:** Password Spraying saldırısı -> Ele geçirilen hesaplarla oltalama saldırısı
+
+| Aktivite | Event Id | ATT&CK ID | Aşama |
+|---|---|---|---|
+| **WScript** veya **cscript.exe** **%TEMP%** altında **.exe** uzantılı bir dosya **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1140](https://attack.mitre.org/techniques/T1140/)| Dropper |
+| **WScript** veya **cscript.exe** **%TEMP%** altında **.exe** uzantılı bir dosya **çalıştırır** | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | [T1106](https://attack.mitre.org/techniques/T1106/)| Dropper |
+| **Path bilgisi %TEMP%** olan bir işlem **HKLM\Software** veya **HKCU\Software** altında bir anahtar değer ikilisi **yaratır** | [4657](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4657) | N/A | Ransomware |
