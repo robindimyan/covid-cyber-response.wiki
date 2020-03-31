@@ -11,10 +11,16 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 
 
 ## Netwalker Fidye Zararlısı
-**Yaygın Enfeksiyon Yolu:** Password Spraying saldırısı -> Ele geçirilen hesaplarla oltalama saldırısı
+**Yaygın Enfeksiyon Yolu:** Password Spraying -> Ele geçirilen hesaplar ile oltalama
 
 | Aktivite | Event Id | ATT&CK ID | Aşama |
 |---|---|---|---|
 | **WScript** veya **cscript.exe** **%TEMP%** altında **.exe** uzantılı bir dosya **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1140](https://attack.mitre.org/techniques/T1140/)| Dropper |
 | **WScript** veya **cscript.exe** **%TEMP%** altında **.exe** uzantılı bir dosya **çalıştırır** | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | [T1106](https://attack.mitre.org/techniques/T1106/)| Dropper |
 | **Path bilgisi %TEMP%** olan bir işlem **HKLM\Software** veya **HKCU\Software** altında bir anahtar değer ikilisi **yaratır** | [4657](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4657) | N/A | Ransomware |
+
+**Olaya Müdahale Kiti:** [netwalker-response.ps1](https://github.com/robindimyan/covid-cyber-response/blob/master/scripts/netwalker-response.ps1)
+**Aldığı Aksiyonlar:**
+ * Pathinde %TEMP% geçen prosesleri bul
+ * Bulduğun tüm prosesleri durdur
+ * Zararlıyı bulunduğu konumdan masaüstüne .malware uzantısıyla taşı
