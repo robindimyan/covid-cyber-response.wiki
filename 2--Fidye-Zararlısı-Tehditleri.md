@@ -29,3 +29,12 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
  * Zararlıyı bulunduğu konumdan masaüstüne .malware uzantısıyla taşı
 
 ***
+
+## Trickbot Trojan Zararlısı
+**Yaygın Enfeksiyon Yolu:**  Oltalama saldırısı veya MS17-010 (Eternal Blue)
+
+| Aktivite | Event Id | ATT&CK ID | Aşama |
+|---|---|---|---|
+| **%Application Data%** dizini altında Dll dosyalarını **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1140](https://attack.mitre.org/techniques/T1140/)| Trojan |
+| **Scheduled Task** altına kendisini **ekler** | [4698](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4698) | [T1053](https://attack.mitre.org/techniques/T1053/)| Trojan |
+| **Powershell** ve **sc.exe** yardımıyla **Windows Defender** servisini **durdurmaya** çalışır | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | [T1089](https://attack.mitre.org/techniques/T1089/)| Trojan |
