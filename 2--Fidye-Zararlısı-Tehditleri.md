@@ -9,6 +9,15 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 | Registry **Run** anahtarı altında **svchos** isminde bir girdi **yaratır** | [4657](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4657) | [T1060](https://attack.mitre.org/techniques/T1060/)| Ransomware |
 | **cmd.exe** Prosesini **/C REG ADD "HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" /v "svchos" /t REG_SZ /d "C:\ZARARLI\DOSYANIN\YOLU" /f** parametreleriyle **çalıştırır** | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | [T1059](https://attack.mitre.org/techniques/T1059/)| Ransomware |
 
+***
+**Ryuk Olaya Müdahale Kiti:** [ryuk-response.ps1](https://github.com/robindimyan/covid-cyber-response/blob/master/scripts/ryuk-response.ps1)
+
+**Aldığı Aksiyonlar:**
+ * Run\svchos key'inin değerini al
+ * Orada yazan konumdan zararlıyı masaüstüne .malware uzantısıyla taşı
+ * Run\svchos key'ini sil
+ * Bilgisayara reboot at
+***
 
 ## Netwalker Fidye Zararlısı
 **Yaygın Enfeksiyon Yolu:** Password Spraying -> Ele geçirilen hesaplar ile oltalama
