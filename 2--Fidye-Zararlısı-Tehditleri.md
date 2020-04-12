@@ -76,6 +76,14 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 | Registry **Run** anahtarı altında **2019nCoV** isminde bir girdi **yaratır** | [4657](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4657) | [T1060](https://attack.mitre.org/techniques/T1060/) | Ransomware |
 | **Startup** dizini altında **.lnk** uzantılı bir dosya **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1060](https://attack.mitre.org/techniques/T1060/) | Ransomware |
 
+**N2019CoV Olaya Müdahale Kiti:** [n2019cov-response.ps1](https://github.com/robindimyan/covid-cyber-response/blob/master/scripts/n2019cov-response.ps1)
+
+**Aldığı Aksiyonlar:**
+ * Run\2019nCoV keyinin degerini al
+ * O pathe git, dosyayi oradan al ve masaustune .malware uzantısıyla tasi
+ * Run\2019nCoV keyini sil
+ * Bilgisayara reboot at
+
 ***
 
 ## Sorena Fidye Zararlısı
