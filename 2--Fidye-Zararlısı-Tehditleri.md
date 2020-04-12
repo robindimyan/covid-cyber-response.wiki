@@ -77,3 +77,13 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 | **Startup** dizini altında **.lnk** uzantılı bir dosya **yaratır**. | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1060](https://attack.mitre.org/techniques/T1060/) | Ransomware |
 
 ***
+
+## Sorena Fidye Zararlısı
+**Yaygın Enfeksiyon Yolu:**  Oltalama saldırısı
+
+| Aktivite | Event Id | ATT&CK ID | Aşama |
+|---|---|---|---|
+| Şifrelediği dizinlerin içerisinde **unlock_all_files.txt** isminde fidye notu dosyalarını **yaratır**. | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
+| **taskkill.exe** vasıtasıyla **sqlservr.exe** ve **sqlceip.exe** işlemlerini **kapatır**. | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
+
+***
