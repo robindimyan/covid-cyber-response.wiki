@@ -61,9 +61,9 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 
 | Aktivite | Event Id | ATT&CK ID | Aşama |
 |---|---|---|---|
-| Şifrelediği dizinlerin içerisinde **[a-z0-9]+-readme.txt** isminde fidye notu dosyalarını **yaratır**. | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
-| **Powershell** vasıtasıyla Shadow Copy dosyalarını siler. | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
-| **Vssadmin.exe** ve **Bcdedit.exe** vasıtasıyla Shadow Copy dosyalarını siler. | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
+| Şifrelediği dizinlerin içerisinde **[a-z0-9]+-readme.txt** isminde fidye notu dosyalarını **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
+| **Powershell** vasıtasıyla Shadow Copy dosyalarını siler | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
+| **Vssadmin.exe** ve **Bcdedit.exe** vasıtasıyla Shadow Copy dosyalarını siler | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
 
 ***
 
@@ -72,9 +72,9 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 
 | Aktivite | Event Id | ATT&CK ID | Aşama |
 |---|---|---|---|
-| **AppData\Local** dizini altında **çalıştırılabilir uzantılı** bir dosya **yaratır**. | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
+| **AppData\Local** dizini altında **çalıştırılabilir uzantılı** bir dosya **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
 | Registry **Run** anahtarı altında **2019nCoV** isminde bir girdi **yaratır** | [4657](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4657) | [T1060](https://attack.mitre.org/techniques/T1060/) | Ransomware |
-| **Startup** dizini altında **.lnk** uzantılı bir dosya **yaratır**. | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1060](https://attack.mitre.org/techniques/T1060/) | Ransomware |
+| **Startup** dizini altında **.lnk** uzantılı bir dosya **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | [T1060](https://attack.mitre.org/techniques/T1060/) | Ransomware |
 
 ***
 
@@ -83,7 +83,7 @@ Bu sayfada sağlık sektörünü hedeflemiş veya hedefleme ihtimali bulunan ba�
 
 | Aktivite | Event Id | ATT&CK ID | Aşama |
 |---|---|---|---|
-| Şifrelediği dizinlerin içerisinde **unlock_all_files.txt** isminde fidye notu dosyalarını **yaratır**. | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
-| **taskkill.exe** vasıtasıyla **sqlservr.exe** ve **sqlceip.exe** işlemlerini **kapatır**. | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
+| Şifrelediği dizinlerin içerisinde **unlock_all_files.txt** isminde fidye notu dosyalarını **yaratır** | [4656](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4656) | - | Ransomware |
+| **taskkill.exe** vasıtasıyla **sqlservr.exe** ve **sqlceip.exe** işlemlerini **kapatır** | [4688](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4688) | - | Ransomware |
 
 ***
